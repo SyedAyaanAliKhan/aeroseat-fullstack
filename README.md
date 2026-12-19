@@ -109,8 +109,8 @@ The unique constraint on `seat_no` guarantees two passengers can never hold the 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/SyedAyaanAliKhan/aeroseat.git
-cd aeroseat
+git clone https://github.com/SyedAyaanAliKhan/aeroseat-fullstack.git
+cd aeroseat-fullstack
 ```
 
 ### 2. Backend setup
